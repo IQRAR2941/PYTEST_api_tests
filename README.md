@@ -1,4 +1,4 @@
-# pytest — Fixtures & conftest Practice
+# pytest — Fixtures & conftest 
 
 Test suite demonstrating pytest fixtures and shared test configuration using conftest.py.
 
